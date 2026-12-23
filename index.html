@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="id">
+<head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1" name="viewport">
+<title>Astara - Satu Mitra Beragam Kebutuhan</title>
+<meta content="Astara membantu UMKM sampai perusahaan besar mengadakan seragam, merchandise, packaging, dan cetakan. Berbasis di Bekasi, mengirim ke seluruh Indonesia. Harga lewat penawaran." name="description">
+<!-- Hapus baris noindex di bawah ini saat semua isian placeholder sudah terisi dan situs siap diumumkan -->
+<meta content="noindex, nofollow" name="robots">
+<meta content="#374F82" name="theme-color">
+<meta content="website" property="og:type">
+<meta content="id_ID" property="og:locale">
+<meta content="Astara" property="og:site_name">
+<meta content="Astara - Satu Mitra Beragam Kebutuhan" property="og:title">
+<meta content="Satu Mitra Beragam Kebutuhan. Harga lewat penawaran, pesan lewat WhatsApp, kirim ke seluruh Indonesia." property="og:description">
+<link href="assets/favicon.svg" rel="icon" type="image/svg+xml">
+<link as="font" crossorigin href="assets/fonts/inter-latin.woff2" rel="preload" type="font/woff2">
+<link href="assets/css/site.css" rel="stylesheet">
+<link href="assets/css/katalog.css" rel="stylesheet">
+<script>
+/* Foto yang belum ada dilewati, lalu dicoba .webp dan .png. Kalau tidak ada, kotak abu-abu tetap tampil. */
+function imgNext(img) {
+  var ext = ['jpg', 'webp', 'png'];
+  var i = (parseInt(img.getAttribute('data-i'), 10) || 0) + 1;
+  if (i < ext.length) {
+    img.setAttribute('data-i', i);
+    img.src = img.getAttribute('data-base') + '.' + ext[i];
+  } else {
+    img.onerror = null;
+    img.remove();
+  }
+}
+</script>
+<script>
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObserver' in window) {
+  document.documentElement.classList.add('js');
+}
+</script>
+</head>
+<body class="bg-[#F1F2E9] font-sans text-[#22262B] antialiased text-[16px]">
+<a class="skip-link" href="#konten">Lewati ke konten</a>
+<!-- HEADER -->
+<header class="fixed top-0 left-0 w-full z-50 bg-[#F1F2E9]/[0.72] backdrop-blur-[14px] backdrop-saturate-[150%] border-b border-[#374F82]/15">
+<div class="h-[68px] w-full max-w-[1440px] mx-auto px-5 md:px-8 lg:px-12 flex items-center justify-between gap-6">
+<div class="flex items-center gap-4">
+<button aria-controls="mobile-drawer" aria-expanded="false" aria-label="Buka menu navigasi" class="lg:hidden p-1 text-[#22262B] hover:text-[#374F82] transition-colors" id="menu-open" type="button"><svg aria-hidden="true" class="w-6 h-6" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="18" y2="18"/></svg></button>
+<a aria-label="Astara, ke beranda" href="#beranda"><img alt="Astara" src="assets/logo-astara.svg" style="height:32px;width:auto"></a>
+</div>
+<nav aria-label="Menu utama" class="hidden lg:flex items-center gap-8 h-full">
+<a class="nav-link h-full flex items-center text-[15px] transition-colors" data-nav="beranda" href="#beranda">Beranda</a>
+<a class="nav-link h-full flex items-center text-[15px] transition-colors" data-nav="produk" href="#produk">Produk</a>
+<a class="nav-link h-full flex items-center text-[15px] transition-colors" data-nav="cara-pesan" href="#cara-pesan">Cara pesan</a>
+<a class="nav-link h-full flex items-center text-[15px] transition-colors" data-nav="kontak" href="#kontak">Kontak</a>
+</nav>
+<div class="flex items-center gap-4">
+<a class="hidden sm:inline-flex items-center justify-center px-6 h-[42px] bg-[#374F82] hover:bg-[#2B3E67] text-[#F1F2E9] font-medium text-[14px] rounded-full transition-colors select-none" data-wa="Halo Astara, saya ingin minta penawaran" href="#kontak">Minta penawaran</a>
+</div>
+</div>
+</header>
+<!-- Menu HP -->
+<div class="fixed inset-0 z-50 bg-[#22262B]/40 backdrop-blur-sm hidden" data-drawer-close id="mobile-drawer-backdrop"></div>
+<aside aria-label="Menu navigasi" class="fixed top-0 left-0 bottom-0 z-50 w-72 max-w-[85vw] bg-[#F1F2E9] border-r border-[#374F82]/15 transform -translate-x-full transition-transform duration-300 ease-in-out flex flex-col justify-between p-6" id="mobile-drawer" inert>
+<div class="flex flex-col gap-6">
+<div class="flex items-center justify-between pb-4 border-b border-[#374F82]/15">
+<img alt="Astara" src="assets/logo-astara.svg" style="height:28px;width:auto">
+<button aria-label="Tutup menu" class="p-1 text-[#565B62] hover:text-[#22262B]" data-drawer-close type="button"><svg aria-hidden="true" class="w-6 h-6" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+</div>
+<nav aria-label="Menu utama" class="flex flex-col gap-2">
+<a class="drawer-link px-4 py-2.5 rounded-[6px] text-[15px] transition-colors" data-drawer-close data-nav="beranda" href="#beranda">Beranda</a>
+<a class="drawer-link px-4 py-2.5 rounded-[6px] text-[15px] transition-colors" data-drawer-close data-nav="produk" href="#produk">Produk</a>
+<a class="drawer-link px-4 py-2.5 rounded-[6px] text-[15px] transition-colors" data-drawer-close data-nav="cara-pesan" href="#cara-pesan">Cara pesan</a>
+<a class="drawer-link px-4 py-2.5 rounded-[6px] text-[15px] transition-colors" data-drawer-close data-nav="kontak" href="#kontak">Kontak</a>
+</nav>
+</div>
+<div class="flex flex-col gap-4 pt-6 border-t border-[#374F82]/15">
+<a class="w-full flex items-center justify-center px-4 h-[44px] bg-[#374F82] hover:bg-[#2B3E67] text-[#F1F2E9] font-medium text-[14px] rounded-full transition-colors select-none" data-drawer-close data-wa="Halo Astara, saya ingin minta penawaran" href="#kontak">Minta penawaran</a>
+</div>
+</aside>
+<main id="konten" class="w-full pt-[68px] bg-[#F1F2E9] min-h-[calc(100vh-68px)]">
+<div class="flex flex-col w-full gap-[112px] pb-[112px]">
+<!-- 2. HERO SECTION -->
+<section class="hero" id="beranda">
+<img alt="" class="hero-img" data-base="assets/img/hero" fetchpriority="high" onerror="imgNext(this)" src="assets/img/hero.jpg">
+<div class="hero-wash"></div>
+<div class="hero-in">
+<h1 class="hero-h1">Beragam kebutuhan pengadaan, dalam satu tempat</h1>
+<p class="hero-p">Kami mengurus pengadaan merchandise, percetakan, konveksi, dan packaging untuk UMKM sampai perusahaan besar. Cukup kirim kebutuhan Anda, akan kami kirim penawaranya.</p>
+<div class="hero-cta">
+<a class="hero-btn hero-btn-fill" data-wa="Halo Astara, saya ingin minta penawaran" href="#kontak">Minta penawaran</a>
+<a class="hero-btn hero-btn-line" href="#produk">Lihat produk</a>
+</div>
+</div>
+</section>
+<!-- 4. KATALOG PRODUK -->
+<section class="w-full max-w-[1440px] mx-auto px-5 md:px-8 lg:px-12" id="produk">
+<div class="flex flex-col mb-8">
+<h2 class="font-heading text-[32px] md:text-[40px] leading-tight text-[#22262B] font-bold tracking-tight mb-2">Katalog produk</h2>
+<p class="text-[16px] md:text-[18px] text-[#565B62]">Pilih produk yang Anda butuhkan, lalu minta penawaran lewat WhatsApp.</p>
+</div>
+<!-- 4 Tab -->
+<div class="prod-nav">
+<div aria-label="Kategori Produk" class="flex flex-wrap items-center gap-6" role="tablist">
+<button aria-controls="panel-atk" aria-selected="true" class="category-tab py-3 text-left text-[15px] transition-all text-[#374F82] border-b-2 border-[#768948] font-bold -mb-[1px]" id="tab-atk" role="tab" tabindex="0" type="button">
+           Merchandise
+          </button>
+<button aria-controls="panel-cetak" aria-selected="false" class="category-tab py-3 text-left text-[15px] transition-all text-[#565B62] hover:text-[#22262B] font-medium -mb-[1px]" id="tab-cetak" role="tab" tabindex="-1" type="button">
+            Media Percetakan
+          </button>
+<button aria-controls="panel-konveksi" aria-selected="false" class="category-tab py-3 text-left text-[15px] transition-all text-[#565B62] hover:text-[#22262B] font-medium -mb-[1px]" id="tab-konveksi" role="tab" tabindex="-1" type="button">
+            Konveksi &amp; Seragam
+          </button>
+<button aria-controls="panel-packaging" aria-selected="false" class="category-tab py-3 text-left text-[15px] transition-all text-[#565B62] hover:text-[#22262B] font-medium -mb-[1px]" id="tab-merchandise" role="tab" tabindex="-1" type="button">
+            Packaging
+          </button>
+</div>
+<a class="prod-all" href="produk.html">
+  Lihat Semua Produk
+  <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>
+</a>
+</div>
+<!-- Tab Panels Container -->
+<div class="w-full">
+<!-- PANEL 1: Merchandise (id panel-atk, tampil pertama) -->
+<div aria-labelledby="tab-atk" class="tab-panel grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6" id="panel-atk" role="tabpanel">
+<div class="flex flex-col">
+<div class="relative overflow-hidden w-full aspect-[3/4] bg-[#D9DBD0] rounded-[4px] mb-4"><img alt="Tas" class="absolute inset-0 w-full h-full object-cover" data-base="assets/img/produk/tas" loading="lazy" onerror="imgNext(this)" src="assets/img/produk/tas.jpg"></div>
+<div class="flex flex-col flex-1 justify-between">
+<div>
+<h3 class="font-heading text-[18px] text-[#22262B] font-semibold mb-1">Tas</h3>
+<p class="text-[14px] text-[#565B62] leading-relaxed">Tas dengan desain sesuai identitas Anda.</p>
+</div>
+<div class="mt-4 pt-3 border-t border-[#374F82]/15 flex items-center justify-between">
+<a aria-label="Tanya produk Tas" class="text-[14px] text-[#374F82] underline decoration-[#374F82] font-medium" data-wa="Halo Astara, saya ingin tanya produk Tas" href="#kontak">Tanya produk ini</a>
+<label class="inline-flex items-center gap-2 cursor-pointer select-none">
+<input class="w-4 h-4 rounded-[2px] border-[#374F82] text-[#374F82] accent-[#374F82] focus:ring-[#374F82] cursor-pointer" type="checkbox">
+<span class="text-[14px] text-[#22262B]">Pilih</span>
+</label>
+</div>
+</div>
+</div>
+<div class="flex flex-col">
+<div class="relative overflow-hidden w-full aspect-[3/4] bg-[#D9DBD0] rounded-[4px] mb-4"><img alt="Tumbler" class="absolute inset-0 w-full h-full object-cover" data-base="assets/img/produk/tumbler" loading="lazy" onerror="imgNext(this)" src="assets/img/produk/tumbler.jpg"></div>
+<div class="flex flex-col flex-1 justify-between">
+<div>
+<h3 class="font-heading text-[18px] text-[#22262B] font-semibold mb-1">Tumbler</h3>
+<p class="text-[14px] text-[#565B62] leading-relaxed">Tumbler dengan logo atau desain sesuai kebutuhan Anda.</p>
+</div>
+<div class="mt-4 pt-3 border-t border-[#374F82]/15 flex items-center justify-between">
+<a aria-label="Tanya produk Tumbler" class="text-[14px] text-[#374F82] underline decoration-[#374F82] font-medium" data-wa="Halo Astara, saya ingin tanya produk Tumbler" href="#kontak">Tanya produk ini</a>
+<label class="inline-flex items-center gap-2 cursor-pointer select-none">
+<input class="w-4 h-4 rounded-[2px] border-[#374F82] text-[#374F82] accent-[#374F82] focus:ring-[#374F82] cursor-pointer" type="checkbox">
+<span class="text-[14px] text-[#22262B]">Pilih</span>
+</label>
+</div>
+</div>
+</div>
+<div class="flex flex-col">
+<div class="relative overflow-hidden w-full aspect-[3/4] bg-[#D9DBD0] rounded-[4px] mb-4"><img alt="Kartu Uang Elektronik" class="absolute inset-0 w-full h-full object-cover" data-base="assets/img/produk/kartu-uang-elektronik" loading="lazy" onerror="imgNext(this)" src="assets/img/produk/kartu-uang-elektronik.jpg"></div>
+<div class="flex flex-col flex-1 justify-between">
+<div>
+<h3 class="font-heading text-[18px] text-[#22262B] font-semibold mb-1">Kartu Uang Elektronik</h3>
+<p class="text-[14px] text-[#565B62] leading-relaxed">Kartu uang elektronik dengan desain khusus sesuai identitas Anda.</p>
+</div>
+<div class="mt-4 pt-3 border-t border-[#374F82]/15 flex items-center justify-between">
+<a aria-label="Tanya produk Kartu Uang Elektronik" class="text-[14px] text-[#374F82] underline decoration-[#374F82] font-medium" data-wa="Halo Astara, saya ingin tanya produk Kartu Uang Elektronik" href="#kontak">Tanya produk ini</a>
+<label class="inline-flex items-center gap-2 cursor-pointer select-none">
+<input class="w-4 h-4 rounded-[2px] border-[#374F82] text-[#374F82] accent-[#374F82] focus:ring-[#374F82] cursor-pointer" type="checkbox">
+<span class="text-[14px] text-[#22262B]">Pilih</span>
+</label>
+</div>
+</div>
+</div>
+<div class="flex flex-col">
+<div class="relative overflow-hidden w-full aspect-[3/4] bg-[#D9DBD0] rounded-[4px] mb-4"><img alt="Gift Set Eksklusif" class="absolute inset-0 w-full h-full object-cover" data-base="assets/img/produk/gift-set-eksklusif" loading="lazy" onerror="imgNext(this)" src="assets/img/produk/gift-set-eksklusif.jpg"></div>
+<div class="flex flex-col flex-1 justify-between">
+<div>
+<h3 class="font-heading text-[18px] text-[#22262B] font-semibold mb-1">Gift Set Eksklusif</h3>
+<p class="text-[14px] text-[#565B62] leading-relaxed">Paket hadiah berisi beberapa produk pilihan, disusun sesuai kebutuhan Anda.</p>
+</div>
+<div class="mt-4 pt-3 border-t border-[#374F82]/15 flex items-center justify-between">
+<a aria-label="Tanya produk Gift Set Eksklusif" class="text-[14px] text-[#374F82] underline decoration-[#374F82] font-medium" data-wa="Halo Astara, saya ingin tanya produk Gift Set Eksklusif" href="#kontak">Tanya produk ini</a>
+<label class="inline-flex items-center gap-2 cursor-pointer select-none">
+<input class="w-4 h-4 rounded-[2px] border-[#374F82] text-[#374F82] accent-[#374F82] focus:ring-[#374F82] cursor-pointer" type="checkbox">
+<span class="text-[14px] text-[#22262B]">Pilih</span>
+</label>
+</div>
+</div>
+</div>
+</div>
+<!-- PANEL 2: Media Percetakan (id panel-cetak) -->
+<div aria-labelledby="tab-cetak" class="tab-panel grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 hidden" id="panel-cetak" role="tabpanel">
+<div class="flex flex-col">
+<div class="relative overflow-hidden w-full aspect-[3/4] bg-[#D9DBD0] rounded-[4px] mb-4"><img alt="Notebook" class="absolute inset-0 w-full h-full object-cover" data-base="assets/img/produk/notebook" loading="lazy" onerror="imgNext(this)" src="assets/img/produk/notebook.jpg"></div>
+<div class="flex flex-col flex-1 justify-between">
+<div>
+<h3 class="font-heading text-[18px] text-[#22262B] font-semibold mb-1">Notebook</h3>
+<p class="text-[14px] text-[#565B62] leading-relaxed">Notebook dengan sampul dan isi sesuai kebutuhan Anda.</p>
+</div>
+<div class="mt-4 pt-3 border-t border-[#374F82]/15 flex items-center justify-between">
+<a aria-label="Tanya produk Notebook" class="text-[14px] text-[#374F82] underline decoration-[#374F82] font-medium" data-wa="Halo Astara, saya ingin tanya produk Notebook" href="#kontak">Tanya produk ini</a>
+<label class="inline-flex items-center gap-2 cursor-pointer select-none">
+<input class="w-4 h-4 rounded-[2px] border-[#374F82] text-[#374F82] accent-[#374F82] focus:ring-[#374F82] cursor-pointer" type="checkbox">
+<span class="text-[14px] text-[#22262B]">Pilih</span>
+</label>
+</div>
+</div>
+</div>
+<div class="flex flex-col">
+<div class="relative overflow-hidden w-full aspect-[3/4] bg-[#D9DBD0] rounded-[4px] mb-4"><img alt="Kalender" class="absolute inset-0 w-full h-full object-cover" data-base="assets/img/produk/kalender" loading="lazy" onerror="imgNext(this)" src="assets/img/produk/kalender.jpg"></div>
+<div class="flex flex-col flex-1 justify-between">
+<div>
+<h3 class="font-heading text-[18px] text-[#22262B] font-semibold mb-1">Kalender</h3>
+<p class="text-[14px] text-[#565B62] leading-relaxed">Kalender dengan desain sesuai identitas Anda.</p>
+</div>
+<div class="mt-4 pt-3 border-t border-[#374F82]/15 flex items-center justify-between">
+<a aria-label="Tanya produk Kalender" class="text-[14px] text-[#374F82] underline decoration-[#374F82] font-medium" data-wa="Halo Astara, saya ingin tanya produk Kalender" href="#kontak">Tanya produk ini</a>
+<label class="inline-flex items-center gap-2 cursor-pointer select-none">
+<input class="w-4 h-4 rounded-[2px] border-[#374F82] text-[#374F82] accent-[#374F82] focus:ring-[#374F82] cursor-pointer" type="checkbox">
+<span class="text-[14px] text-[#22262B]">Pilih</span>
+</label>
+</div>
+</div>
+</div>
+<div class="flex flex-col">
+<div class="relative overflow-hidden w-full aspect-[3/4] bg-[#D9DBD0] rounded-[4px] mb-4"><img alt="Banner" class="absolute inset-0 w-full h-full object-cover" data-base="assets/img/produk/banner" loading="lazy" onerror="imgNext(this)" src="assets/img/produk/banner.jpg"></div>
+<div class="flex flex-col flex-1 justify-between">
+<div>
+<h3 class="font-heading text-[18px] text-[#22262B] font-semibold mb-1">Banner</h3>
+<p class="text-[14px] text-[#565B62] leading-relaxed">Banner untuk promosi dan acara, dengan ukuran sesuai kebutuhan.</p>
+</div>
+<div class="mt-4 pt-3 border-t border-[#374F82]/15 flex items-center justify-between">
+<a aria-label="Tanya produk Banner" class="text-[14px] text-[#374F82] underline decoration-[#374F82] font-medium" data-wa="Halo Astara, saya ingin tanya produk Banner" href="#kontak">Tanya produk ini</a>
+<label class="inline-flex items-center gap-2 cursor-pointer select-none">
+<input class="w-4 h-4 rounded-[2px] border-[#374F82] text-[#374F82] accent-[#374F82] focus:ring-[#374F82] cursor-pointer" type="checkbox">
+<span class="text-[14px] text-[#22262B]">Pilih</span>
+</label>
+</div>
+</div>
+</div>
+<div class="flex flex-col">
+<div class="relative overflow-hidden w-full aspect-[3/4] bg-[#D9DBD0] rounded-[4px] mb-4"><img alt="Kartu Nama" class="absolute inset-0 w-full h-full object-cover" data-base="assets/img/produk/kartu-nama" loading="lazy" onerror="imgNext(this)" src="assets/img/produk/kartu-nama.jpg"></div>
+<div class="flex flex-col flex-1 justify-between">
+<div>
+<h3 class="font-heading text-[18px] text-[#22262B] font-semibold mb-1">Kartu Nama</h3>
+<p class="text-[14px] text-[#565B62] leading-relaxed">Kartu nama dengan desain dan bahan sesuai pilihan Anda.</p>
+</div>
+<div class="mt-4 pt-3 border-t border-[#374F82]/15 flex items-center justify-between">
+<a aria-label="Tanya produk Kartu Nama" class="text-[14px] text-[#374F82] underline decoration-[#374F82] font-medium" data-wa="Halo Astara, saya ingin tanya produk Kartu Nama" href="#kontak">Tanya produk ini</a>
+<label class="inline-flex items-center gap-2 cursor-pointer select-none">
+<input class="w-4 h-4 rounded-[2px] border-[#374F82] text-[#374F82] accent-[#374F82] focus:ring-[#374F82] cursor-pointer" type="checkbox">
+<span class="text-[14px] text-[#22262B]">Pilih</span>
+</label>
+</div>
+</div>
+</div>
+</div>
+<!-- PANEL 3: Konveksi &amp; Seragam (id panel-konveksi) -->
+<div aria-labelledby="tab-konveksi" class="tab-panel hidden grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6" id="panel-konveksi" role="tabpanel">
+<div class="flex flex-col">
+<div class="relative overflow-hidden w-full aspect-[3/4] bg-[#D9DBD0] rounded-[4px] mb-4"><img alt="Kaos" class="absolute inset-0 w-full h-full object-cover" data-base="assets/img/produk/kaos" loading="lazy" onerror="imgNext(this)" src="assets/img/produk/kaos.jpg"></div>
+<div class="flex flex-col flex-1 justify-between">
+<div>
+<h3 class="font-heading text-[18px] text-[#22262B] font-semibold mb-1">Kaos</h3>
+<p class="text-[14px] text-[#565B62] leading-relaxed">Kaos dengan desain dan ukuran sesuai kebutuhan Anda.</p>
+</div>
+<div class="mt-4 pt-3 border-t border-[#374F82]/15 flex items-center justify-between">
+<a aria-label="Tanya produk Kaos" class="text-[14px] text-[#374F82] underline decoration-[#374F82] font-medium" data-wa="Halo Astara, saya ingin tanya produk Kaos" href="#kontak">Tanya produk ini</a>
+<label class="inline-flex items-center gap-2 cursor-pointer select-none">
+<input class="w-4 h-4 rounded-[2px] border-[#374F82] text-[#374F82] accent-[#374F82] focus:ring-[#374F82] cursor-pointer" type="checkbox">
+<span class="text-[14px] text-[#22262B]">Pilih</span>
+</label>
+</div>
+</div>
+</div>
+<div class="flex flex-col">
+<div class="relative overflow-hidden w-full aspect-[3/4] bg-[#D9DBD0] rounded-[4px] mb-4"><img alt="Polo" class="absolute inset-0 w-full h-full object-cover" data-base="assets/img/produk/polo" loading="lazy" onerror="imgNext(this)" src="assets/img/produk/polo.jpg"></div>
+<div class="flex flex-col flex-1 justify-between">
+<div>
+<h3 class="font-heading text-[18px] text-[#22262B] font-semibold mb-1">Polo</h3>
+<p class="text-[14px] text-[#565B62] leading-relaxed">Kaos polo untuk seragam kerja atau acara, dengan logo sesuai kebutuhan.</p>
+</div>
+<div class="mt-4 pt-3 border-t border-[#374F82]/15 flex items-center justify-between">
+<a aria-label="Tanya produk Polo" class="text-[14px] text-[#374F82] underline decoration-[#374F82] font-medium" data-wa="Halo Astara, saya ingin tanya produk Polo" href="#kontak">Tanya produk ini</a>
+<label class="inline-flex items-center gap-2 cursor-pointer select-none">
+<input class="w-4 h-4 rounded-[2px] border-[#374F82] text-[#374F82] accent-[#374F82] focus:ring-[#374F82] cursor-pointer" type="checkbox">
+<span class="text-[14px] text-[#22262B]">Pilih</span>
+</label>
+</div>
+</div>
+</div>
+<div class="flex flex-col">
+<div class="relative overflow-hidden w-full aspect-[3/4] bg-[#D9DBD0] rounded-[4px] mb-4"><img alt="Kemeja" class="absolute inset-0 w-full h-full object-cover" data-base="assets/img/produk/kemeja" loading="lazy" onerror="imgNext(this)" src="assets/img/produk/kemeja.jpg"></div>
+<div class="flex flex-col flex-1 justify-between">
+<div>
+<h3 class="font-heading text-[18px] text-[#22262B] font-semibold mb-1">Kemeja</h3>
+<p class="text-[14px] text-[#565B62] leading-relaxed">Kemeja seragam untuk kantor dan acara, sesuai ukuran dan desain Anda.</p>
+</div>
+<div class="mt-4 pt-3 border-t border-[#374F82]/15 flex items-center justify-between">
+<a aria-label="Tanya produk Kemeja" class="text-[14px] text-[#374F82] underline decoration-[#374F82] font-medium" data-wa="Halo Astara, saya ingin tanya produk Kemeja" href="#kontak">Tanya produk ini</a>
+<label class="inline-flex items-center gap-2 cursor-pointer select-none">
+<input class="w-4 h-4 rounded-[2px] border-[#374F82] text-[#374F82] accent-[#374F82] focus:ring-[#374F82] cursor-pointer" type="checkbox">
+<span class="text-[14px] text-[#22262B]">Pilih</span>
+</label>
+</div>
+</div>
+</div>
+<div class="flex flex-col">
+<div class="relative overflow-hidden w-full aspect-[3/4] bg-[#D9DBD0] rounded-[4px] mb-4"><img alt="Topi" class="absolute inset-0 w-full h-full object-cover" data-base="assets/img/produk/topi" loading="lazy" onerror="imgNext(this)" src="assets/img/produk/topi.jpg"></div>
+<div class="flex flex-col flex-1 justify-between">
+<div>
+<h3 class="font-heading text-[18px] text-[#22262B] font-semibold mb-1">Topi</h3>
+<p class="text-[14px] text-[#565B62] leading-relaxed">Topi dengan logo atau desain sesuai identitas Anda.</p>
+</div>
+<div class="mt-4 pt-3 border-t border-[#374F82]/15 flex items-center justify-between">
+<a aria-label="Tanya produk Topi" class="text-[14px] text-[#374F82] underline decoration-[#374F82] font-medium" data-wa="Halo Astara, saya ingin tanya produk Topi" href="#kontak">Tanya produk ini</a>
+<label class="inline-flex items-center gap-2 cursor-pointer select-none">
+<input class="w-4 h-4 rounded-[2px] border-[#374F82] text-[#374F82] accent-[#374F82] focus:ring-[#374F82] cursor-pointer" type="checkbox">
+<span class="text-[14px] text-[#22262B]">Pilih</span>
+</label>
+</div>
+</div>
+</div>
+</div>
+<!-- PANEL 4: Packaging (id panel-merchandise) -->
+<div aria-labelledby="tab-merchandise" class="tab-panel hidden grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6" id="panel-packaging" role="tabpanel">
+<div class="flex flex-col">
+<div class="relative overflow-hidden w-full aspect-[3/4] bg-[#D9DBD0] rounded-[4px] mb-4"><img alt="Box Makanan" class="absolute inset-0 w-full h-full object-cover" data-base="assets/img/produk/box-makanan" loading="lazy" onerror="imgNext(this)" src="assets/img/produk/box-makanan.jpg"></div>
+<div class="flex flex-col flex-1 justify-between">
+<div>
+<h3 class="font-heading text-[18px] text-[#22262B] font-semibold mb-1">Box Makanan</h3>
+<p class="text-[14px] text-[#565B62] leading-relaxed">Box makanan dengan ukuran dan cetakan sesuai kebutuhan Anda.</p>
+</div>
+<div class="mt-4 pt-3 border-t border-[#374F82]/15 flex items-center justify-between">
+<a aria-label="Tanya produk Box Makanan" class="text-[14px] text-[#374F82] underline decoration-[#374F82] font-medium" data-wa="Halo Astara, saya ingin tanya produk Box Makanan" href="#kontak">Tanya produk ini</a>
+<label class="inline-flex items-center gap-2 cursor-pointer select-none">
+<input class="w-4 h-4 rounded-[2px] border-[#374F82] text-[#374F82] accent-[#374F82] focus:ring-[#374F82] cursor-pointer" type="checkbox">
+<span class="text-[14px] text-[#22262B]">Pilih</span>
+</label>
+</div>
+</div>
+</div>
+<div class="flex flex-col">
+<div class="relative overflow-hidden w-full aspect-[3/4] bg-[#D9DBD0] rounded-[4px] mb-4"><img alt="Sticker Label" class="absolute inset-0 w-full h-full object-cover" data-base="assets/img/produk/sticker-label" loading="lazy" onerror="imgNext(this)" src="assets/img/produk/sticker-label.jpg"></div>
+<div class="flex flex-col flex-1 justify-between">
+<div>
+<h3 class="font-heading text-[18px] text-[#22262B] font-semibold mb-1">Sticker Label</h3>
+<p class="text-[14px] text-[#565B62] leading-relaxed">Sticker label untuk kemasan produk, dengan desain dan ukuran sesuai kebutuhan.</p>
+</div>
+<div class="mt-4 pt-3 border-t border-[#374F82]/15 flex items-center justify-between">
+<a aria-label="Tanya produk Sticker Label" class="text-[14px] text-[#374F82] underline decoration-[#374F82] font-medium" data-wa="Halo Astara, saya ingin tanya produk Sticker Label" href="#kontak">Tanya produk ini</a>
+<label class="inline-flex items-center gap-2 cursor-pointer select-none">
+<input class="w-4 h-4 rounded-[2px] border-[#374F82] text-[#374F82] accent-[#374F82] focus:ring-[#374F82] cursor-pointer" type="checkbox">
+<span class="text-[14px] text-[#22262B]">Pilih</span>
+</label>
+</div>
+</div>
+</div>
+<div class="flex flex-col">
+<div class="relative overflow-hidden w-full aspect-[3/4] bg-[#D9DBD0] rounded-[4px] mb-4"><img alt="Gelas Custom" class="absolute inset-0 w-full h-full object-cover" data-base="assets/img/produk/gelas-custom" loading="lazy" onerror="imgNext(this)" src="assets/img/produk/gelas-custom.jpg"></div>
+<div class="flex flex-col flex-1 justify-between">
+<div>
+<h3 class="font-heading text-[18px] text-[#22262B] font-semibold mb-1">Gelas Custom</h3>
+<p class="text-[14px] text-[#565B62] leading-relaxed">Gelas dengan cetakan logo atau desain sesuai kebutuhan Anda.</p>
+</div>
+<div class="mt-4 pt-3 border-t border-[#374F82]/15 flex items-center justify-between">
+<a aria-label="Tanya produk Gelas Custom" class="text-[14px] text-[#374F82] underline decoration-[#374F82] font-medium" data-wa="Halo Astara, saya ingin tanya produk Gelas Custom" href="#kontak">Tanya produk ini</a>
+<label class="inline-flex items-center gap-2 cursor-pointer select-none">
+<input class="w-4 h-4 rounded-[2px] border-[#374F82] text-[#374F82] accent-[#374F82] focus:ring-[#374F82] cursor-pointer" type="checkbox">
+<span class="text-[14px] text-[#22262B]">Pilih</span>
+</label>
+</div>
+</div>
+</div>
+<div class="flex flex-col">
+<div class="relative overflow-hidden w-full aspect-[3/4] bg-[#D9DBD0] rounded-[4px] mb-4"><img alt="Kantong Plastik" class="absolute inset-0 w-full h-full object-cover" data-base="assets/img/produk/kantong-belanja" loading="lazy" onerror="imgNext(this)" src="assets/img/produk/kantong-belanja.jpg"></div>
+<div class="flex flex-col flex-1 justify-between">
+<div>
+<h3 class="font-heading text-[18px] text-[#22262B] font-semibold mb-1">Kantong Plastik</h3>
+<p class="text-[14px] text-[#565B62] leading-relaxed">Kantong plastik dengan cetakan sesuai identitas Anda.</p>
+</div>
+<div class="mt-4 pt-3 border-t border-[#374F82]/15 flex items-center justify-between">
+<a aria-label="Tanya produk Kantong Plastik" class="text-[14px] text-[#374F82] underline decoration-[#374F82] font-medium" data-wa="Halo Astara, saya ingin tanya produk Kantong Plastik" href="#kontak">Tanya produk ini</a>
+<label class="inline-flex items-center gap-2 cursor-pointer select-none">
+<input class="w-4 h-4 rounded-[2px] border-[#374F82] text-[#374F82] accent-[#374F82] focus:ring-[#374F82] cursor-pointer" type="checkbox">
+<span class="text-[14px] text-[#22262B]">Pilih</span>
+</label>
+</div>
+</div>
+</div>
+</div>
+<!-- Di bawah grid -->
+<div class="mt-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 pt-6 border-t border-[#374F82]/15">
+<p class="text-[15px] text-[#565B62]">
+            Katalog terus bertambah. Tidak menemukan produk yang dicari? Tanyakan lewat WhatsApp.
+          </p>
+<a class="inline-flex items-center justify-center h-[44px] px-6 border-2 border-[#374F82] bg-transparent hover:bg-[#374F82]/5 text-[#374F82] font-medium text-[14px] rounded-[6px] transition-colors select-none shrink-0" data-wa="Halo Astara, saya ingin tanya produk lain" href="#kontak">
+            Tanya produk lain
+          </a>
+</div>
+</section>
+<!-- 7. CARA PESAN -->
+<section class="w-full max-w-[1440px] mx-auto px-5 md:px-8 lg:px-12" id="cara-pesan">
+<div class="flex flex-col mb-10">
+<h2 class="font-heading text-[32px] md:text-[40px] leading-tight text-[#22262B] font-bold tracking-tight mb-2">Cara pesan</h2>
+<p class="text-[16px] md:text-[18px] text-[#565B62]">Empat langkah, semuanya lewat WhatsApp.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-y-10 lg:gap-y-0"><div class="flex flex-col lg:pr-6 lg:border-r lg:border-[#374F82]/15"><span style="font-family: 'Ranade', 'Inter', sans-serif; font-weight: 600; font-size: 16px; color: #374F82; margin-bottom: 20px;">01</span><div style="display: flex; justify-content: center; align-items: center; height: 160px; margin-bottom: 24px;"><img alt="" src="assets/img/langkah/langkah-1.svg" style="height:200px;width:auto;max-width:100%;object-fit:contain"></div><h3 style="font-family: 'Ranade', 'Inter', sans-serif; font-weight: 600; font-size: 18px; color: #22262B; margin-bottom: 8px;">Kirim kebutuhan Anda</h3><p style="font-family: 'Inter', system-ui, sans-serif; font-size: 15px; line-height: 1.55; color: #565B62;">Sebutkan produk, jumlah, dan tanggal barang dibutuhkan.</p></div><div class="flex flex-col lg:px-6 lg:border-r lg:border-[#374F82]/15"><span style="font-family: 'Ranade', 'Inter', sans-serif; font-weight: 600; font-size: 16px; color: #374F82; margin-bottom: 20px;">02</span><div style="display: flex; justify-content: center; align-items: center; height: 160px; margin-bottom: 24px;"><img alt="" src="assets/img/langkah/langkah-2.svg" style="height:200px;width:auto;max-width:100%;object-fit:contain"></div><h3 style="font-family: 'Ranade', 'Inter', sans-serif; font-weight: 600; font-size: 18px; color: #22262B; margin-bottom: 8px;">Pilih dari katalog atau ceritakan idenya</h3><p style="font-family: 'Inter', system-ui, sans-serif; font-size: 15px; line-height: 1.55; color: #565B62;">Pilih produk dari katalog, atau ceritakan barang yang Anda cari. Kirim logo atau contoh desain kalau sudah ada.</p></div><div class="flex flex-col lg:px-6 lg:border-r lg:border-[#374F82]/15"><span style="font-family: 'Ranade', 'Inter', sans-serif; font-weight: 600; font-size: 16px; color: #374F82; margin-bottom: 20px;">03</span><div style="display: flex; justify-content: center; align-items: center; height: 160px; margin-bottom: 24px;"><img alt="" src="assets/img/langkah/langkah-3.svg" style="height:190px;width:auto;max-width:100%;object-fit:contain"></div><h3 style="font-family: 'Ranade', 'Inter', sans-serif; font-weight: 600; font-size: 18px; color: #22262B; margin-bottom: 8px;">Terima penawaran</h3><p style="font-family: 'Inter', system-ui, sans-serif; font-size: 15px; line-height: 1.55; color: #565B62;">Kami kirim penawaran tertulis berisi rincian harga. </span></p></div><div class="flex flex-col lg:pl-6"><span style="font-family: 'Ranade', 'Inter', sans-serif; font-weight: 600; font-size: 16px; color: #374F82; margin-bottom: 20px;">04</span><div style="display: flex; justify-content: center; align-items: center; height: 160px; margin-bottom: 24px;"><img alt="" src="assets/img/langkah/langkah-4.svg" style="height:250px;width:auto;max-width:100%;object-fit:contain"></div><h3 style="font-family: 'Ranade', 'Inter', sans-serif; font-weight: 600; font-size: 18px; color: #22262B; margin-bottom: 8px;">Konfirmasi dan pengiriman</h3><p style="font-family: 'Inter', system-ui, sans-serif; font-size: 15px; line-height: 1.55; color: #565B62;">Setelah Anda setuju, pesanan diproduksi lalu dikirim. Kami kabari saat barang berangkat.</p></div></div>
+</section>
+<!-- 8. FAQ -->
+<section class="w-full max-w-[1440px] mx-auto px-5 md:px-8 lg:px-12" id="faq">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
+<!-- Kolom Kiri -->
+<div class="lg:col-span-5 flex flex-col">
+<h2 class="font-heading text-[32px] md:text-[40px] leading-tight text-[#22262B] font-bold tracking-tight mb-3">Pertanyaan yang sering diajukan</h2>
+<p class="text-[16px] md:text-[18px] text-[#565B62] mb-6">
+              Ada pertanyaan yang belum terjawab? Tanya lewat WhatsApp.
+            </p>
+<div>
+<a class="inline-flex items-center justify-center h-[46px] px-6 bg-[#374F82] hover:bg-[#2B3E67] text-[#F1F2E9] font-medium text-[15px] rounded-[6px] transition-colors select-none" data-wa="Halo Astara, saya ingin bertanya" href="#kontak">
+                Tanya lewat WhatsApp
+              </a>
+</div>
+</div>
+<!-- Kolom Kanan: Akordeon 8 Pertanyaan -->
+<div class="lg:col-span-7 flex flex-col divide-y divide-[#374F82]/15 border-t border-b border-[#374F82]/15" id="faq-accordion">
+<!-- Q1 (Terbuka) -->
+<div class="faq-item py-5">
+<button aria-expanded="true" class="faq-trigger w-full flex items-center justify-between text-left gap-4 text-[16px] text-[#22262B] font-semibold focus:outline-none" type="button">
+<span>Bagaimana cara mengetahui harganya?</span>
+<span class="faq-icon text-[#374F82] text-[22px] font-medium leading-none select-none">−</span>
+</button>
+<div class="faq-content mt-3 text-[15px] text-[#565B62] leading-relaxed">
+                Harga tidak kami tampilkan karena bergantung pada jumlah, bahan, ukuran, dan teknik cetak atau bordir. Kirim kebutuhan Anda lewat WhatsApp, lalu kami kirim penawaran tertulis.
+              </div>
+</div>
+<!-- Q2 -->
+<div class="faq-item py-5">
+<button aria-expanded="false" class="faq-trigger w-full flex items-center justify-between text-left gap-4 text-[16px] text-[#22262B] font-semibold focus:outline-none" type="button">
+<span>Berapa minimal pemesanan?</span>
+<span class="faq-icon text-[#374F82] text-[22px] font-medium leading-none select-none">+</span>
+</button>
+<div class="faq-content hidden mt-3 text-[15px] text-[#565B62] leading-relaxed">
+<span class="bg-[#FFF1B8] text-[#22262B] px-1.5 py-0.5 rounded">[isi: minimal order per jenis produk]</span>. Jika kebutuhan Anda di bawah angka itu, tanyakan saja lewat WhatsApp.
+              </div>
+</div>
+<!-- Q3 -->
+<div class="faq-item py-5">
+<button aria-expanded="false" class="faq-trigger w-full flex items-center justify-between text-left gap-4 text-[16px] text-[#22262B] font-semibold focus:outline-none" type="button">
+<span>Berapa lama pengerjaannya?</span>
+<span class="faq-icon text-[#374F82] text-[22px] font-medium leading-none select-none">+</span>
+</button>
+<div class="faq-content hidden mt-3 text-[15px] text-[#565B62] leading-relaxed">
+                Lamanya tergantung produk dan jumlah, dan estimasi pastinya kami tulis di penawaran. Gambaran kasarnya: <span class="bg-[#FFF1B8] text-[#22262B] px-1.5 py-0.5 rounded">[isi: kisaran waktu per jenis produk]</span>. Sebutkan tanggal Anda membutuhkan barang, nanti kami kabari apakah waktunya cukup.
+              </div>
+</div>
+<!-- Q4 -->
+<div class="faq-item py-5">
+<button aria-expanded="false" class="faq-trigger w-full flex items-center justify-between text-left gap-4 text-[16px] text-[#22262B] font-semibold focus:outline-none" type="button">
+<span>Apakah bisa dikirim ke luar kota?</span>
+<span class="faq-icon text-[#374F82] text-[22px] font-medium leading-none select-none">+</span>
+</button>
+<div class="faq-content hidden mt-3 text-[15px] text-[#565B62] leading-relaxed">
+                Bisa. Kami berbasis di Bekasi dan mengirim ke seluruh Indonesia. Ongkos kirim kami tulis di penawaran.
+              </div>
+</div>
+<!-- Q5 -->
+<div class="faq-item py-5">
+<button aria-expanded="false" class="faq-trigger w-full flex items-center justify-between text-left gap-4 text-[16px] text-[#22262B] font-semibold focus:outline-none" type="button">
+<span>Saya belum punya desain. Bagaimana?</span>
+<span class="faq-icon text-[#374F82] text-[22px] font-medium leading-none select-none">+</span>
+</button>
+<div class="faq-content hidden mt-3 text-[15px] text-[#565B62] leading-relaxed">
+<span class="bg-[#FFF1B8] text-[#22262B] px-1.5 py-0.5 rounded">[isi: apakah Anda membantu desain, dan biayanya]</span>. Kalau sudah punya logo atau desain, siapkan file dalam format <span class="bg-[#FFF1B8] text-[#22262B] px-1.5 py-0.5 rounded">[isi: format yang diterima]</span>.
+              </div>
+</div>
+<!-- Q6 -->
+<div class="faq-item py-5">
+<button aria-expanded="false" class="faq-trigger w-full flex items-center justify-between text-left gap-4 text-[16px] text-[#22262B] font-semibold focus:outline-none" type="button">
+<span>Apakah bisa melihat contoh sebelum produksi?</span>
+<span class="faq-icon text-[#374F82] text-[22px] font-medium leading-none select-none">+</span>
+</button>
+<div class="faq-content hidden mt-3 text-[15px] text-[#565B62] leading-relaxed">
+<span class="bg-[#FFF1B8] text-[#22262B] px-1.5 py-0.5 rounded">[isi: ya/tidak, dan bentuknya]</span>
+</div>
+</div>
+<!-- Q7 -->
+<div class="faq-item py-5">
+<button aria-expanded="false" class="faq-trigger w-full flex items-center justify-between text-left gap-4 text-[16px] text-[#22262B] font-semibold focus:outline-none" type="button">
+<span>Bagaimana pembayarannya?</span>
+<span class="faq-icon text-[#374F82] text-[22px] font-medium leading-none select-none">+</span>
+</button>
+<div class="faq-content hidden mt-3 text-[15px] text-[#565B62] leading-relaxed">
+<span class="bg-[#FFF1B8] text-[#22262B] px-1.5 py-0.5 rounded">[isi: skema pembayaran]</span>. Rincian lengkapnya tertulis di penawaran.
+              </div>
+</div>
+<!-- Q8 -->
+<div class="faq-item py-5">
+<button aria-expanded="false" class="faq-trigger w-full flex items-center justify-between text-left gap-4 text-[16px] text-[#22262B] font-semibold focus:outline-none" type="button">
+<span>Produk yang saya cari tidak ada di katalog.</span>
+<span class="faq-icon text-[#374F82] text-[22px] font-medium leading-none select-none">+</span>
+</button>
+<div class="faq-content hidden mt-3 text-[15px] text-[#565B62] leading-relaxed">
+                Katalog kami terus bertambah dan belum semua produk ditampilkan. Ceritakan yang Anda cari lewat WhatsApp, kami kabari apakah bisa dikerjakan.
+              </div>
+</div>
+</div>
+</div>
+</section>
+<!-- KLIEN -->
+<section class="w-full max-w-[1440px] mx-auto px-5 md:px-8 lg:px-12" id="klien">
+<div class="flex flex-col items-center">
+<h2 class="font-heading text-[22px] md:text-[30px] leading-snug text-[#565B62] font-light tracking-[0.04em] text-center mb-10 md:mb-14">Perusahaan yang sudah bekerja sama dengan kami</h2>
+<div class="flex flex-wrap items-center justify-center gap-x-4 xl:gap-x-6 gap-y-6 w-full">
+<div class="flex items-center justify-center"><img alt="Logo klien 1" class="w-[clamp(104px,11vw,160px)] h-[clamp(64px,6.2vw,88px)] object-contain" data-base="assets/img/klien/klien-1" loading="lazy" onerror="imgNext(this)" src="assets/img/klien/klien-1.png"><span class="[img+&]:hidden w-[160px] h-[64px] rounded-[4px] bg-[#D9DBD0] flex items-center justify-center"><span class="text-[14px] bg-[#FFF1B8] text-[#22262B] px-1.5 py-0.5 rounded">[isi: logo klien]</span></span></div>
+<div class="flex items-center justify-center"><img alt="Logo klien 2" class="w-[clamp(104px,11vw,160px)] h-[clamp(64px,6.2vw,88px)] object-contain" data-base="assets/img/klien/klien-2" loading="lazy" onerror="imgNext(this)" src="assets/img/klien/klien-2.png"><span class="[img+&]:hidden w-[160px] h-[64px] rounded-[4px] bg-[#D9DBD0] flex items-center justify-center"><span class="text-[14px] bg-[#FFF1B8] text-[#22262B] px-1.5 py-0.5 rounded">[isi: logo klien]</span></span></div>
+<div class="flex items-center justify-center"><img alt="Logo klien 3" class="w-[clamp(104px,11vw,160px)] h-[clamp(64px,6.2vw,88px)] object-contain" data-base="assets/img/klien/klien-3" loading="lazy" onerror="imgNext(this)" src="assets/img/klien/klien-3.jpg"><span class="[img+&]:hidden w-[160px] h-[64px] rounded-[4px] bg-[#D9DBD0] flex items-center justify-center"><span class="text-[14px] bg-[#FFF1B8] text-[#22262B] px-1.5 py-0.5 rounded">[isi: logo klien]</span></span></div>
+<div class="flex items-center justify-center"><img alt="Logo klien 4" class="w-[clamp(104px,11vw,160px)] h-[clamp(64px,6.2vw,88px)] object-contain" data-base="assets/img/klien/klien-4" loading="lazy" onerror="imgNext(this)" src="assets/img/klien/klien-4.png"><span class="[img+&]:hidden w-[160px] h-[64px] rounded-[4px] bg-[#D9DBD0] flex items-center justify-center"><span class="text-[14px] bg-[#FFF1B8] text-[#22262B] px-1.5 py-0.5 rounded">[isi: logo klien]</span></span></div>
+<div class="flex items-center justify-center"><img alt="Logo klien 5" class="w-[clamp(104px,11vw,160px)] h-[clamp(64px,6.2vw,88px)] object-contain" data-base="assets/img/klien/klien-5" loading="lazy" onerror="imgNext(this)" src="assets/img/klien/klien-5.png"><span class="[img+&]:hidden w-[160px] h-[64px] rounded-[4px] bg-[#D9DBD0] flex items-center justify-center"><span class="text-[14px] bg-[#FFF1B8] text-[#22262B] px-1.5 py-0.5 rounded">[isi: logo klien]</span></span></div>
+<div class="flex items-center justify-center"><img alt="Logo klien 6" class="w-[clamp(104px,11vw,160px)] h-[clamp(64px,6.2vw,88px)] object-contain" data-base="assets/img/klien/klien-6" loading="lazy" onerror="imgNext(this)" src="assets/img/klien/klien-6.png"><span class="[img+&]:hidden w-[160px] h-[64px] rounded-[4px] bg-[#D9DBD0] flex items-center justify-center"><span class="text-[14px] bg-[#FFF1B8] text-[#22262B] px-1.5 py-0.5 rounded">[isi: logo klien]</span></span></div>
+<div class="flex items-center justify-center"><img alt="Logo klien 7" class="w-[clamp(104px,11vw,160px)] h-[clamp(64px,6.2vw,88px)] object-contain" data-base="assets/img/klien/klien-7" loading="lazy" onerror="imgNext(this)" src="assets/img/klien/klien-7.png"><span class="[img+&]:hidden w-[160px] h-[64px] rounded-[4px] bg-[#D9DBD0] flex items-center justify-center"><span class="text-[14px] bg-[#FFF1B8] text-[#22262B] px-1.5 py-0.5 rounded">[isi: logo klien]</span></span></div>
+</div>
+</div>
+</section>
+<!-- 9. BLOK PENUTUP -->
+<section class="w-full max-w-[1440px] mx-auto px-5 md:px-8 lg:px-12" id="kontak">
+<div class="cta">
+<div class="cta-body">
+<h2 class="font-heading text-[32px] md:text-[40px] leading-tight text-[#22262B] font-bold tracking-tight mb-3">
+          Punya Kebutuhan Pengadaan?
+        </h2>
+<p class="text-[16px] md:text-[18px] text-[#565B62] leading-relaxed mb-8 max-w-[34rem]">
+          Sampaikan produk dan jumlah yang Anda butuhkan. Kami siapkan penawarannya.
+        </p>
+<div class="flex flex-wrap items-center gap-4">
+<a class="inline-flex items-center justify-center h-[46px] px-6 bg-[#374F82] hover:bg-[#2B3E67] text-[#F1F2E9] font-medium text-[15px] rounded-[6px] transition-colors select-none" data-wa="Halo Astara, saya ingin minta penawaran" href="#kontak">
+            Minta penawaran
+          </a>
+<a class="btn-outline" data-email="Permintaan penawaran" data-needs="email" href="#kontak">
+            Kirim email
+          </a>
+</div>
+</p>
+</div>
+<div class="cta-photo">
+<img src="assets/img/cta.jpg" alt="" loading="lazy" decoding="async" onerror="this.remove()">
+</div>
+</div>
+</section>
+</div>
+
+</main>
+<!-- FOOTER -->
+<footer class="ft">
+<div class="ft-in">
+<div class="ft-top">
+<div class="ft-brand">
+<img alt="Astara" class="ft-logo" src="assets/logo-astara.svg">
+<p>Astara membantu UMKM sampai perusahaan besar mengadakan seragam, merchandise, packaging, dan cetakan dari satu mitra. <br>Berbasis di Bekasi, mengirim ke seluruh Indonesia.</p>
+</div>
+<div class="ft-cols">
+<nav aria-label="Navigasi footer">
+<h2 class="ft-h">Navigasi</h2>
+<ul class="ft-list">
+<li><a href="#beranda">Beranda</a></li>
+<li><a href="#produk">Produk</a></li>
+<li><a href="#cara-pesan">Cara pesan</a></li>
+</ul>
+</nav>
+<div>
+<h2 class="ft-h">Kontak</h2>
+<ul class="ft-list">
+<li class="hidden" data-needs="email"><a data-email="Permintaan penawaran" href="#kontak">Email</a></li>
+<li class="hidden" data-needs="whatsapp"><a data-wa="" href="#kontak">WhatsApp</a></li>
+<li class="hidden" data-needs="instagram"><a data-fill-ig href="#kontak">Instagram</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="ft-line"></div>
+<div class="ft-bottom">
+<div>
+<a href="syarat.html">Terms of Service</a>
+<a href="privasi.html">Privacy Policy</a>
+</div>
+<div>
+<span>Satu Mitra Beragam Kebutuhan</span>
+<span>Astara &copy; 2026</span>
+</div>
+</div>
+</div>
+</footer>
+<!-- Produk terpilih -->
+<div aria-label="Produk terpilih" class="hidden flex fixed bottom-4 left-1/2 -translate-x-1/2 z-40 w-[calc(100%-2rem)] max-w-[760px] bg-[#374F82] text-[#F1F2E9] rounded-[8px] shadow-lg px-5 py-4 flex-col sm:flex-row sm:items-center gap-3 sm:gap-6" id="tray" role="region">
+<div aria-live="polite" class="min-w-0 flex-1">
+<p class="text-[15px] font-semibold" id="tray-count"></p>
+<p class="text-[14px] text-[#C9CFD8] truncate" id="tray-names"></p>
+</div>
+<div class="flex items-center gap-4 shrink-0">
+<button class="text-[14px] underline text-[#F1F2E9]" id="tray-clear" type="button">Hapus pilihan</button>
+<a class="inline-flex items-center justify-center h-[44px] px-5 bg-[#F1F2E9] hover:bg-white text-[#374F82] font-medium text-[14px] rounded-[6px] transition-colors select-none" href="#kontak" id="tray-send">Minta penawaran</a>
+</div>
+</div>
+<script src="assets/js/config.js"></script>
+<script src="assets/js/katalog.js"></script>
+<script defer src="assets/js/site.js"></script>
+<script defer src="assets/js/katalog-halaman.js"></script>
+</body>
+</html>
