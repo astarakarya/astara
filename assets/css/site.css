@@ -158,3 +158,8 @@ header.fixed:not(.hdr-clear){
   .prod-nav [role="tablist"]{flex:1 1 auto}
   .prod-all{order:0;margin-left:0;padding:12px 0;white-space:nowrap}
 }
+
+/* ===== Perbaikan mobile ===== */
+@media (max-width: 767px) {
+
+}
