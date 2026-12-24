@@ -161,5 +161,11 @@ header.fixed:not(.hdr-clear){
 
 /* ===== Perbaikan mobile ===== */
 @media (max-width: 767px) {
-
+  /* 1. Kartu produk 2 kolom */
+  .tab-panel, div.k-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 12px; }
+  .tab-panel h3, .k-card .k-nama { font-size: 15px; line-height: 1.3; }
+  .tab-panel p, .k-card .k-desk { font-size: 13px; line-height: 1.5; }
+  .tab-panel .flex-1 > .border-t, .k-card .k-aksi { flex-direction: column; align-items: flex-start; gap: 4px; }
+  .tab-panel .flex-1 > .border-t a, .k-card .k-aksi a,
+  .tab-panel label, .k-card .k-pilih { display: inline-flex; align-items: center; min-height: 36px; font-size: 13px; }
 }
